@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 test.describe('Login Page', () => {
 
     test.beforeEach(async ({ page }) => {
-        await page.goto('https://www.saucedemo.com');
+        await page.goto('/');
     });
     test('Scenario 1 - Verify page elements', async ({ page }) => {
 
