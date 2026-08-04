@@ -28,7 +28,7 @@ export default defineConfig({
   retries: 1,
 
   // Use one worker in CI, otherwise use the default
-  workers: process.env.CI ? 1 : undefined,
+  workers: process.env.CI ? 1 : undefined,  
 
   // HTML report
   reporter: 'html',
